@@ -5,21 +5,21 @@
 class Modapi < Formula
   desc "Moderation API CLI: moderate content and manage your setup from the terminal"
   homepage "https://github.com/moderation-api/cli"
-  version "0.7.0"
+  version "0.8.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/moderation-api/cli/releases/download/v0.7.0/modapi_Darwin_x86_64.tar.gz"
-      sha256 "0fc2c4e76e1ff77638c669153c2421cf8ff8f014ab0687aed5ea823ff0868f4c"
+      url "https://github.com/moderation-api/cli/releases/download/v0.8.0/modapi_Darwin_x86_64.tar.gz"
+      sha256 "b4cf3e6e07d14dae4d8f7fc701a942b5375d97659059d9a67773671106e77827"
 
       define_method(:install) do
         bin.install "modapi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/moderation-api/cli/releases/download/v0.7.0/modapi_Darwin_arm64.tar.gz"
-      sha256 "c783f690a426062a37250562829c788bb199bbb907dea821ca3c6e546d9e4cb0"
+      url "https://github.com/moderation-api/cli/releases/download/v0.8.0/modapi_Darwin_arm64.tar.gz"
+      sha256 "7a32c4f2af4467b2bfa6faa1a9de044b6e09a201de27d129d1906742d431a0bb"
 
       define_method(:install) do
         bin.install "modapi"
@@ -29,15 +29,15 @@ class Modapi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/moderation-api/cli/releases/download/v0.7.0/modapi_Linux_x86_64.tar.gz"
-      sha256 "17ab4f95064b5086ab8bcb3db3ef292ab228f4345f6c36e0cdc01143e18ab3e4"
+      url "https://github.com/moderation-api/cli/releases/download/v0.8.0/modapi_Linux_x86_64.tar.gz"
+      sha256 "e58b75ef7fdb587ddbeeb7f4f77c24e0328dfa2ef5b339d2abbb784aec4ed321"
       define_method(:install) do
         bin.install "modapi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/moderation-api/cli/releases/download/v0.7.0/modapi_Linux_arm64.tar.gz"
-      sha256 "374f012e99693e510c2a468066670ae475d9695b0b59693fdc86138cc6f80b78"
+      url "https://github.com/moderation-api/cli/releases/download/v0.8.0/modapi_Linux_arm64.tar.gz"
+      sha256 "1fa0bb05f2ce83ca76151af659c3828874b16db62e96fabadbe8466101975c13"
       define_method(:install) do
         bin.install "modapi"
       end
